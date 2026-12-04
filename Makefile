@@ -1,9 +1,9 @@
 all: up
 
 up:
-	@mkdir -p /home/paula/data
-	@mkdir -p /home/paula/data/mariadb
-	@mkdir -p /home/paula/data/wordpress
+	@mkdir -p /home/paulgonz/data
+	@mkdir -p /home/paulgonz/data/mariadb
+	@mkdir -p /home/paulgonz/data/wordpress
 	@sudo docker-compose -f srcs/docker-compose.yml up
 
 down:

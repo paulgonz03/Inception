@@ -3,7 +3,7 @@ set -e
 
 # Generate certs
 mkdir -p /etc/nginx/ssl
-if [ ! -f /etc/nginx/ssl/nginx.crt ]; then
+if [ ! -f /etc/nginx/ssl/key.crt ]; then
     echo "Generating self-signed SSL certificate for paulgonz..."
 
     openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
